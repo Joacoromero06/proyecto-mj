@@ -34,7 +34,7 @@ CPU y domain-group estaditicas que el kernel computa, para activar: `sysctl kern
 | 4 | domain<N> <name> <cpumask> # indicates over which cpu works # 50 long values |
 
 | n | significado estadistica-cpu |
-| :--- | ---: |
+| :--- | :--- |
 | 1 | # `sched_yield()` |
 | 2 | contador legacy de array expiration en el O(1) scheduler |
 | 3 | # schedule() |
@@ -46,7 +46,7 @@ CPU y domain-group estaditicas que el kernel computa, para activar: `sysctl kern
 | 9 | # time slices runned | 
 
 | n | significado estadistica domain (<state> := busy \| idle \| newly idle ) |
-| :--- | ---: | 
+| :--- | :--- | 
 | 1 | # `sched_balance_rq()` when `<state>` |
 | 2 | # `sched_balance_rq()` chequeo y no necesitaba balanceo when `<state>` |
 | 3 | # `sched_balance_rq()` intento mover +tasks y fallo when `<state>` |
@@ -58,6 +58,4 @@ CPU y domain-group estaditicas que el kernel computa, para activar: `sysctl kern
 | 9 | # `detach_task()` a pesar de que la task era *cache-hot* when `<state>` |
 | 10 | # `sched_balance_rq() no encontro *rq-busier* while `<state>` | 
 | 11 | # encontro una *rq-busier* while `<state>`, pero no un *group-busier* |
-
-
 

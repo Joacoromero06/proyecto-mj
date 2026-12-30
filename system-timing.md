@@ -9,7 +9,7 @@ Mide time-lost-waiting (tiempo perdido esperando un recurso), metrica: PSI
 El sistema calcula la metrica en archivos separados en el directorio `pressure`
 
 | n | File: io-cpu-irq-memory | 
-| :--- | ---: |
+| --- | --- |
 | 1 | some avg10=x.xx avg60=x.xx avg300=x.xx total=y |
 | 2 | full avg10=x.xx avg60=x.xx avg300=x.xx total=y |
 
@@ -27,7 +27,7 @@ total: "microseconds acumulados desde el inicio"
 CPU y domain-group estaditicas que el kernel computa, para activar: `sysctl kernel.sched_schedstats=1`
 
 | n | File: schedstat | 
-| :--- | ---: |
+| :--- | :--- |
 | 1 | version x # 17 es la actual |
 | 2 | timestamp x |  
 | 3 | cpu<N> 1 2 3 4 5 6 7 8 9 |
